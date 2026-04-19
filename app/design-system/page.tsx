@@ -77,7 +77,7 @@ export default function DesignSystemPage() {
             <LogoMark className="h-16 w-16" />
           </Showcase>
           <Showcase label="Símbolo sobre verde" variant="lime">
-            <LogoMark className="h-16 w-16 text-ink-900" />
+            <LogoMark className="h-16 w-16 text-ink-900" variant="mono" />
           </Showcase>
         </div>
       </Section>
